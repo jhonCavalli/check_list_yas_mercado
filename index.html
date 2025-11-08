@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Checklist de Mercado</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>Checklist de Mercado</h1>
+      <div class="header-icon">🛒</div>
+    </header>
+
+    <main class="container">
+      <section class="card add-card">
+        <h2>Adicionar Item</h2>
+        <form id="form-item">
+          <input
+            type="text"
+            id="item-input"
+            placeholder="Digite o nome do produto"
+            required
+          />
+          <select id="categoria">
+            <option value="limpeza">🧼 Limpeza</option>
+            <option value="alimentos">🍚 Alimentos Básicos</option>
+            <option value="feira">🥦 Feira</option>
+            <option value="higiene">🧴 Higiene Pessoal</option>
+            <option value="utilidades">🏠 Utilidades</option>
+          </select>
+          <button type="submit" class="btn primary">Adicionar</button>
+        </form>
+      </section>
+
+      <!-- Listas por categoria -->
+      <section class="card list-card" id="listas-container">
+        <h2>Minhas Categorias</h2>
+        <div class="categoria" id="limpeza">
+          <h3>🧼 Produtos de Limpeza</h3>
+          <ul class="lista"></ul>
+        </div>
+
+        <div class="categoria" id="alimentos">
+          <h3>🍚 Alimentos Básicos</h3>
+          <ul class="lista"></ul>
+        </div>
+
+        <div class="categoria" id="feira">
+          <h3>🥦 Feira</h3>
+          <ul class="lista"></ul>
+        </div>
+
+        <div class="categoria" id="higiene">
+          <h3>🧴 Higiene Pessoal</h3>
+          <ul class="lista"></ul>
+        </div>
+
+        <div class="categoria" id="utilidades">
+          <h3>🏠 Utilidades</h3>
+          <ul class="lista"></ul>
+        </div>
+      </section>
+
+      <aside class="card resumo-card">
+        <h2>Resumo Geral</h2>
+        <div class="summary-row">
+          <span>Total de Itens:</span> <strong id="total-itens">0</strong>
+        </div>
+        <div class="summary-row">
+          <span>Itens Marcados:</span> <strong id="itens-marcados">0</strong>
+        </div>
+        <button id="limpar-lista" class="btn ghost">Limpar Tudo</button>
+      </aside>
+    </main>
+
+    <footer class="app-footer">
+      <small>Checklist salvo no navegador 💜</small>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
